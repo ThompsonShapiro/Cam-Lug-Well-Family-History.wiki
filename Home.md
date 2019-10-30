@@ -35,6 +35,7 @@ We pay a price for using _sites.rootsweb.com_'s free hosting:
 * Server side includes and server side processing, such as PHP, is not allowed;
 * Password protected web pages are not allowed; &
 * Ancestry.com places ads on our webpages.
+
 On the other hand, we get unlimited storage space and excellent uptime. And keeping out hackers is Ancestry.com's responsibility.
 
 __Page Layout Approach.__
