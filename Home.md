@@ -1,0 +1,12 @@
+Welcome to the Cam-Lug-Well-Family-History wiki!
+# Repository for the family history website [Campbells, Luggs & Blackwells of Nelson, PA](https://sites.rootsweb.com/~capane/)
+
+## Intro
+Work on this website began back in 2000. It was originally conceived as a place to showcase a digital edition of the four volumes of the [Campbell Cousins Correspondence](https://sites.rootsweb.com/~capane/CCCVolumes.html), which was originally published in 1923 through 1926. Tom Zurflieh and Bill Thompson had republished hardcopy versions of volumes I & II with appendices of footnotes. But by the time Vol. II was printed it became obvious that our knowledge of the people and places mentioned in the correspondence was dynamic and ever evolving and hardcopy wasn't the solution. That if we republished the _Campbell Cousins Correspondence_ volumes on the web, footnotes (and links) could be updated dynamically as additional info was discovered. It took years of working on it in snatches of free time, but with the help of the late [Sandra (Buck)](https://www.wikitree.com/wiki/Buck-5959) Garrett with transcribing Vol. III, eventually all four volumes were turned into web pages.
+
+Even before Vol. IV was on the web, lots of other things had been placed on the our web site: photo albums, old letters, maps, write-ups of family and regional history, and minutes of old Campbell Reunions and of the Campbell Cousins Dinners.
+
+## Our Website's Beginnings
+RootsWeb was formed by, and run by, an all volunteer group of genealogy volunteers and financially supported by donations from users. Ever since the 1980s we had been using RootsWeb message boards to find and communicate with each other and had created our own mail list on RootsWeb to keep in touch. And we had published a family tree on RootsWeb's WorldConnect site, so the free hosting for family history sites on RootsWeb's Freepages was a natural and easy choice.
+
+I had years of programming experience, but knew nothing about the design of websites, the design of web pages, or of the language used to create web pages -- Hypertext Markup Language (at that time HTML-3 was the standard). So I read books like crazy and embarked on using our word processing files of CCC Volumes I & II and their appendices 
